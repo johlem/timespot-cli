@@ -1,6 +1,6 @@
 [package]
 name = "timespot-cli"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Offline world clocks and event time conversion for your terminal"
 license = "Apache-2.0"

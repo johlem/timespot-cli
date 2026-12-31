@@ -47,7 +47,7 @@ Open [GitHub Releases](https://github.com/johlem/timespot-cli/releases/latest) a
 Linux or macOS: extract the archive and run the executable from the extracted directory:
 
 ```sh
-tar -xzf timespot-v0.1.0-linux-x86_64.tar.gz
+tar -xzf timespot-v0.1.1-linux-x86_64.tar.gz
 ./timespot --version
 ./timespot
 ```
@@ -57,7 +57,7 @@ For macOS, substitute the matching macOS archive name. On Windows, extract the Z
 Linux (GNU coreutils):
 
 ```sh
-sha256sum timespot-v0.1.0-linux-x86_64.tar.gz
+sha256sum timespot-v0.1.1-linux-x86_64.tar.gz
 ```
 
 macOS: `shasum -a 256 <archive>`. Windows: `Get-FileHash <archive> -Algorithm SHA256`. Compare the displayed hash with the entry for that exact file in `SHA256SUMS`.
@@ -226,4 +226,4 @@ See [developer and capture guide](docs/DEVELOPMENT.md) for architecture, catalog
 
 ## License
 
-Code: [Apache License 2.0](LICENSE). See [NOTICE](NOTICE). Location dataset: CC BY 4.0 with [GeoNames attribution](data/README.md).
+Code: [Apache License 2.0](LICENSE) from v0.1.1 onward. The original v0.1.0 release was published with MIT license files. See [NOTICE](NOTICE). Location dataset: CC BY 4.0 with [GeoNames attribution](data/README.md).
