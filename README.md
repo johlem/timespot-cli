@@ -226,4 +226,4 @@ See [developer and capture guide](docs/DEVELOPMENT.md) for architecture, catalog
 
 ## License
 
-Code: MIT. Location dataset: CC BY 4.0 with [GeoNames attribution](data/README.md).
+Code: [Apache License 2.0](LICENSE). See [NOTICE](NOTICE). Location dataset: CC BY 4.0 with [GeoNames attribution](data/README.md).

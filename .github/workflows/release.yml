@@ -180,6 +180,6 @@ jobs:
           Run the extracted binary with --help or launch its interactive dashboard.
           Rust/Cargo is not required. Windows and macOS binaries are not externally code-signed or notarized.
 
-          Verify downloads against SHA256SUMS. See the repository README and developer documentation for usage.
+          Verify downloads against SHA256SUMS. TimeSpot code is licensed under Apache-2.0; the bundled location data is CC BY 4.0. See the repository README and developer documentation for usage.
           NOTES
           gh release create "$TAG" release/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "TimeSpot $TAG" --notes "$(cat notes.md)" --generate-notes
